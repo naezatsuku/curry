@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.recipetineats.com)",
+      "WebFetch(domain:www.indianhealthyrecipes.com)",
+      "WebFetch(domain:khinskitchen.com)"
+    ]
+  }
+}
